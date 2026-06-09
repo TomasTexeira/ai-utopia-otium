@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --hueso: #f1ebdc;
+  --carbon: #2c2a26;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--hueso);
+  color: var(--carbon);
+}
+
+::selection {
+  background: #b49058;
+  color: #f1ebdc;
+}
+
+/* Roman drop-cap for the opening of the manifesto */
+.dropcap::first-letter {
+  font-family: var(--font-display), Georgia, serif;
+  float: left;
+  font-size: 4.6rem;
+  line-height: 0.78;
+  padding-right: 0.08em;
+  padding-top: 0.06em;
+  color: #b49058;
+  font-weight: 400;
+}
+
+.rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(44, 42, 38, 0.3), transparent);
+}
